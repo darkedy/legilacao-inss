@@ -53,7 +53,7 @@ Dividida por título, em `leis-e-decretos/Constituicao-Federal-1988/`.
 | Título IX, Das Disposições Constitucionais Gerais | [09-Titulo-IX-Disposicoes-Constitucionais-Gerais](leis-e-decretos/Constituicao-Federal-1988/09-Titulo-IX-Disposicoes-Constitucionais-Gerais.md) |
 | ADCT, Ato das Disposições Constitucionais Transitórias | [10-ADCT-Ato-das-Disposicoes-Constitucionais-Transitorias](leis-e-decretos/Constituicao-Federal-1988/10-ADCT-Ato-das-Disposicoes-Constitucionais-Transitorias.md) |
 
-## Normas complementares (2011 a 2025)
+## Normas complementares (2011 a 2026)
 
 Portarias, leis, decisões e enunciados recentes, em `normas-complementares/`, um arquivo por norma. Convertidos de PDF, então tabelas e anexos podem ter o layout imperfeito. Confira o texto oficial em caso de dúvida.
 
@@ -79,6 +79,7 @@ Portarias, leis, decisões e enunciados recentes, em `normas-complementares/`, u
 | PORTARIA DIRBEN/INSS Nº 1.268, DE 28 DE MARÇO DE 2025 - Pensão Especial ao ex-integrante do Batalhão Suez | [Portaria-DIRBEN-INSS-1268-2025-pensao-especial-batalhao-suez](normas-complementares/portarias-instrucoes-e-despachos/Portaria-DIRBEN-INSS-1268-2025-pensao-especial-batalhao-suez.md) |
 | PORTARIA MDS Nº 1.066, DE 18 DE MARÇO DE 2025 - Pente-fino no bolsa-família | [Portaria-MDS-1066-2025-pente-fino-bolsa-familia](normas-complementares/portarias-instrucoes-e-despachos/Portaria-MDS-1066-2025-pente-fino-bolsa-familia.md) |
 | PORTARIA MPS Nº 1.109, DE 6 DE MAIO DE 2025 - Competência para atos de gestão no Ministério | [Portaria-MPS-1109-2025-competencia-atos-gestao](normas-complementares/portarias-instrucoes-e-despachos/Portaria-MPS-1109-2025-competencia-atos-gestao.md) |
+| Portaria MPS nº 125, de 26 de janeiro de 2026 (Regimento Interno do CRPS, compilada até a Portaria MPS nº 462, de 19 de março de 2026; revoga a Portaria MTP nº 4.061/2022) | [Portaria-MPS-125-2026-regimento-interno-crps](normas-complementares/portarias-instrucoes-e-despachos/Portaria-MPS-125-2026-regimento-interno-crps.md) |
 | Portaria MTP nº 4.061, de 12 de dezembro de 2022 (Regimento Interno do CRPS, compilado com alterações) | [Portaria-MTP-4061-2022-regimento-interno-crps](normas-complementares/portarias-instrucoes-e-despachos/Portaria-MTP-4061-2022-regimento-interno-crps.md) |
 | PORTARIA SRGPS/MPS Nº 1.102, DE 8 DE MAIO DE 2025 | [Portaria-SRGPS-MPS-1102-2025-programa-gerenciamento-de-beneficios](normas-complementares/portarias-instrucoes-e-despachos/Portaria-SRGPS-MPS-1102-2025-programa-gerenciamento-de-beneficios.md) |
 | PORTARIA SRGPS/MPS Nº 1.110, DE 8 DE MAIO DE 2025 | [Portaria-SRGPS-MPS-1110-2025-gestao-e-desempenho-pericia](normas-complementares/portarias-instrucoes-e-despachos/Portaria-SRGPS-MPS-1110-2025-gestao-e-desempenho-pericia.md) |
