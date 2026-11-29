@@ -31,6 +31,7 @@ Textos compilados copiados de https://www.planalto.gov.br/ em 28/11/2026. Trecho
 
 | Norma | Assunto | Arquivo |
 | --- | --- | --- |
+| Constituição Federal de 1988 | Constituição da República Federativa do Brasil (texto atualizado até as últimas emendas) | [CF-1988](leis-e-decretos/Constituicao-Federal-1988.md) |
 | Lei nº 8.213/1991 | Planos de Benefícios da Previdência Social | [Lei-8213](leis-e-decretos/Lei-8213-1991-planos-de-beneficios-da-previdencia-social.md) |
 | Lei nº 8.212/1991 | Custeio da Seguridade Social | [Lei-8212](leis-e-decretos/Lei-8212-1991-custeio-da-seguridade-social.md) |
 | Decreto nº 3.048/1999 | Regulamento da Previdência Social | [Decreto-3048](leis-e-decretos/Decreto-3048-1999-regulamento-da-previdencia-social.md) |
