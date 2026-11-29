@@ -113,3 +113,4 @@ Portarias, leis, decisões e enunciados recentes, em `normas-complementares/`, u
 | Ofício-Circular nº 46 DIRBEN/INSS, de 13 de setembro de 2019, Anexo V | [Oficio-Circular-DIRBEN-INSS-46-2019-anexo-V](normas-complementares/oficios-e-pareceres/Oficio-Circular-DIRBEN-INSS-46-2019-anexo-V.md) |
 | Ofício-Circular nº 46 DIRBEN/INSS, de 13 de setembro de 2019 (texto principal) | [Oficio-Circular-DIRBEN-INSS-46-2019-texto](normas-complementares/oficios-e-pareceres/Oficio-Circular-DIRBEN-INSS-46-2019-texto.md) |
 | OFÍCIO SEI CIRCULAR CONJUNTO Nº 14/2024/CGREC/CGRD/DIRBEN - INSS | [Oficio-SEI-Circular-Conjunto-14-2024-CGREC-CGRD-DIRBEN-cumprimento-de-acordao](normas-complementares/oficios-e-pareceres/Oficio-SEI-Circular-Conjunto-14-2024-CGREC-CGRD-DIRBEN-cumprimento-de-acordao.md) |
+| Parecer n. 00037/2025/CONJUR-MPS/CGU/AGU | [Parecer-AGU-CONJUR-MPS-37-2025-carencia-b80](normas-complementares/oficios-e-pareceres/Parecer-AGU-CONJUR-MPS-37-2025-carencia-b80.md) |
