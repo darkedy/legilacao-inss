@@ -1,9 +1,11 @@
 # Legislação INSS em Markdown
 
-Normas de matéria de benefício do INSS, copiadas em `.md` do [Portal IN](https://portalin.inss.gov.br/) em 28/11/2026.
+Índice: [Normas do INSS (Portal IN)](#normas-do-inss-portal-in) · [Leis e decretos (Planalto)](#leis-e-decretos-planalto)
+
+Normas de matéria de benefício do INSS (do [Portal IN](https://portalin.inss.gov.br/)) e legislação previdenciária (do Planalto), copiadas em `.md` em 28/11/2026.
 Trechos revogados aparecem ~~riscados~~, como no site. Para o texto vigente, confira sempre a fonte oficial.
 
-## Índice
+## Normas do INSS (Portal IN)
 
 | Norma | Assunto | Arquivo |
 | --- | --- | --- |
@@ -22,3 +24,13 @@ Trechos revogados aparecem ~~riscados~~, como no site. Para o texto vigente, con
 | Portaria Conjunta DIRBEN/PFE/INSS nº 94/2024 | Cumprimento de decisões de ACPs | [Portaria-Conjunta-94](normas/Portaria-Conjunta-94-2024-cumprimento-de-acps.md) |
 | Anexos | Formulários da IN e das Portarias (links para os .docx do site) | [Anexos](normas/Anexos-IN-128-e-portarias.md) |
 | Portal IN | Página inicial do site | [Início](normas/Portal-IN-pagina-inicial.md) |
+
+## Leis e decretos (Planalto)
+
+Textos compilados copiados de https://www.planalto.gov.br/ em 28/11/2026. Trechos revogados ou alterados aparecem ~~riscados~~.
+
+| Norma | Assunto | Arquivo |
+| --- | --- | --- |
+| Lei nº 8.213/1991 | Planos de Benefícios da Previdência Social | [Lei-8213](leis-e-decretos/Lei-8213-1991-planos-de-beneficios-da-previdencia-social.md) |
+| Lei nº 8.212/1991 | Custeio da Seguridade Social | [Lei-8212](leis-e-decretos/Lei-8212-1991-custeio-da-seguridade-social.md) |
+| Decreto nº 3.048/1999 | Regulamento da Previdência Social | [Decreto-3048](leis-e-decretos/Decreto-3048-1999-regulamento-da-previdencia-social.md) |
