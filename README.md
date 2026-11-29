@@ -99,6 +99,7 @@ Portarias, leis, decisões e enunciados recentes, em `normas-complementares/`, u
 | --- | --- |
 | AÇÃO DIRETA DE INCONSTITUCIONALIDADE 2.110 (STF) | [ADI-2110-STF-carencia-salario-maternidade](normas-complementares/decisoes-enunciados-e-sumulas/ADI-2110-STF-carencia-salario-maternidade.md) |
 | ADI 6.327 (STF) - Prorrogação do salário-maternidade | [ADI-6327-STF-prorrogacao-salario-maternidade](normas-complementares/decisoes-enunciados-e-sumulas/ADI-6327-STF-prorrogacao-salario-maternidade.md) |
+| Enunciado nº 13 do CRPS (ruído), nova redação pela Resolução CRPS nº 29, de 9 de dezembro de 2024 | [Enunciado-CRPS-13-ruido-Resolucao-CRPS-29-2024](normas-complementares/decisoes-enunciados-e-sumulas/Enunciado-CRPS-13-ruido-Resolucao-CRPS-29-2024.md) |
 | Comentários às Súmulas da Turma Nacional de Uniformização dos Juizados Especiais Federais (abril de 2016) | [Comentarios-Sumulas-TNU-2016-04](normas-complementares/decisoes-enunciados-e-sumulas/Comentarios-Sumulas-TNU-2016-04.md) |
 | Enunciados FONAJEF I ao XVIII | [Enunciados-FONAJEF-I-a-XVIII](normas-complementares/decisoes-enunciados-e-sumulas/Enunciados-FONAJEF-I-a-XVIII.md) |
 | Súmulas da Advocacia-Geral da União (consolidação 2025) | [Sumulas-AGU-consolidacao-2025](normas-complementares/decisoes-enunciados-e-sumulas/Sumulas-AGU-consolidacao-2025.md) |
@@ -115,3 +116,4 @@ Portarias, leis, decisões e enunciados recentes, em `normas-complementares/`, u
 | Ofício-Circular nº 46 DIRBEN/INSS, de 13 de setembro de 2019 (texto principal) | [Oficio-Circular-DIRBEN-INSS-46-2019-texto](normas-complementares/oficios-e-pareceres/Oficio-Circular-DIRBEN-INSS-46-2019-texto.md) |
 | OFÍCIO SEI CIRCULAR CONJUNTO Nº 14/2024/CGREC/CGRD/DIRBEN - INSS | [Oficio-SEI-Circular-Conjunto-14-2024-CGREC-CGRD-DIRBEN-cumprimento-de-acordao](normas-complementares/oficios-e-pareceres/Oficio-SEI-Circular-Conjunto-14-2024-CGREC-CGRD-DIRBEN-cumprimento-de-acordao.md) |
 | Parecer n. 00037/2025/CONJUR-MPS/CGU/AGU | [Parecer-AGU-CONJUR-MPS-37-2025-carencia-b80](normas-complementares/oficios-e-pareceres/Parecer-AGU-CONJUR-MPS-37-2025-carencia-b80.md) |
+| Parecer n. 00217/2023/CONJUR-MPS/CGU/AGU (ruído, NEN e revisão do Enunciado nº 13 do CRPS) | [Parecer-AGU-CONJUR-MPS-217-2023-ruido-nen-enunciado-13](normas-complementares/oficios-e-pareceres/Parecer-AGU-CONJUR-MPS-217-2023-ruido-nen-enunciado-13.md) |
